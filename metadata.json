@@ -1,0 +1,6 @@
+{
+  "name": "GALAXY INN POS",
+  "description": "Production hospitality Point of Sale system with PostgreSQL inventory, whole-bottle and shot tracking, waiter accountability tabs, cashier shifts, and financial reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
